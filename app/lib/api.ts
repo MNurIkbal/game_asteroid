@@ -1,4 +1,4 @@
-const BASE_URL = 'http://localhost:8000'
+const BASE_URL = 'http://asteroid.sisfo-kazbim.com'
 
 export const submitScore = async (player_id: number, score: number) => {
   const res = await fetch(`${BASE_URL}/score`, {

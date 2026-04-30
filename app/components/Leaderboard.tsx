@@ -11,7 +11,6 @@ export default function Leaderboard({
   const { data, error, isLoading } = useLeaderboard()
   const [liveScore, setLiveScore] = useState(0)
 
-  // 🔥 RESET SCORE SETIAP GAME ULANG
   useEffect(() => {
     setLiveScore(0)
   }, [gameKey])
@@ -33,7 +32,6 @@ export default function Leaderboard({
     <div className="leaderboard-box">
       <h3 className="leaderboard-title">🏆 Leaderboard</h3>
 
-      {/* 🔥 RESET TO 0 SAAT GAME ULANG */}
       <div className="current-score">
         🎮 Your Score: <b>{liveScore}</b>
       </div>
